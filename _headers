@@ -1,0 +1,5 @@
+/*.mp3
+  Content-Type: audio/mpeg
+  Accept-Ranges: bytes
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=86400
